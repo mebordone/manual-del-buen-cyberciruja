@@ -94,11 +94,10 @@ Roberto Gudiño presentó la **PDC32**: una computadora construida completamente
 La Exposición de Artes y Ciencias incluyó:
 
 - *Silvia la Vidente* — televisor de seguridad reciclado que "lee el futuro".
-- *Poslaroid* — fotocabina construida a partir de un posnet.
-- *Doom en un Posnet* — el clásico shooter corriendo en una terminal de pago.
+- *Poslaroid* — fotocabina hecha con un posnet. La aplicación toma fotos y las imprime en papel térmico mediante una impresora Bluetooth. [Código de Poslaroid](https://github.com/gzalo/poslaroid/).
 - *La caramelera de los amores raros* — máquina tragamonedas con mensajes amorosos.
 - *Octopad* — controlador colectivo de múltiples jugadores.
-- *Line Wobbler* — juego físico con un resorte como joystick y una tira LED como pantalla.
+- *Line Wobbler* — juego físico unidimensional con un resorte como joystick y una tira LED como pantalla.
 - *La Asombrosa Fábrica de Perros* — instalación interactiva.
 - Family Game modificados con **circuit bending** — consolas intervenidas para generar glitches sonoros y visuales controlados.
 - Estación de **video analógico** para intervenciones audiovisuales en tiempo real.
@@ -107,9 +106,16 @@ El cierre fue un show en vivo de **Uctumi** y **Replicant**.
 
 **3° Encuentro Federal — CC Paco Urondo, Buenos Aires, agosto 2025**
 
-- Una **consola construida a partir de una terminal de tarjeta de crédito** — cacharreo en su expresión más directa.
+- Una **consola construida a partir de una terminal de tarjeta de crédito** — adaptación de *Doom* para correr en una terminal de pago. [Código de la adaptación](https://github.com/gzalo/doomgeneric-vx).
 - **Roboticlaje**: kits de robótica educativa construidos con residuos electrónicos por el ingeniero Juan Carrique.
 - Demostraciones de **IA ejecutada localmente** en computadoras viejas — mostrando que el hardware descartado puede correr modelos de lenguaje y visión sin depender de la nube.
+
+**4º Encuentro Federal — CC Islas Malvinas , La Plata, agosto 2026**
+
+- *Escalatrónico7000* — juego mecánico en la que una marioneta de metal escala una madera tallda. [Más información](https://www.todonormal.com/pages/escalatronico7000.html)
+- Una instalación de video analógico en la que la gente podía modificar su propia imagen en tiempo real. [Más información](https://www.instagram.com/mania.talleryescuela/)
+- *Clever Cowboys Never Ever Bite That Cactus* — juego el que los jugadores tiran de las riendas de un caballo de juguete para avanzar. [Más información](https://drnlab.itch.io/clever-cowboys-never-ever-bite-that-cactus)
+- *A jugar con Hugo* — reimplementación multijugador de los minijuegos del programa de televisión de los 90, con cuatro teléfonos como controles. [Código de Hugo - Into the Multiverse](https://github.com/gzalo/hugo-re).
 
 ## Pixel art y text art
 
