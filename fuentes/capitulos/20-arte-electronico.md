@@ -110,11 +110,11 @@ El cierre fue un show en vivo de **Uctumi** y **Replicant**.
 - **Roboticlaje**: kits de robótica educativa construidos con residuos electrónicos por el ingeniero Juan Carrique.
 - Demostraciones de **IA ejecutada localmente** en computadoras viejas — mostrando que el hardware descartado puede correr modelos de lenguaje y visión sin depender de la nube.
 
-**4º Encuentro Federal — CC Islas Malvinas , La Plata, agosto 2026**
+**4º Encuentro Federal — CC Islas Malvinas, La Plata, agosto 2026**
 
-- *Escalatrónico7000* — juego mecánico en la que una marioneta de metal escala una madera tallda. [Más información](https://www.todonormal.com/pages/escalatronico7000.html)
+- *Escalatrónico7000* — juego mecánico en el que una marioneta de metal escala una madera tallada. [Más información](https://www.todonormal.com/pages/escalatronico7000.html)
 - Una instalación de video analógico en la que la gente podía modificar su propia imagen en tiempo real. [Más información](https://www.instagram.com/mania.talleryescuela/)
-- *Clever Cowboys Never Ever Bite That Cactus* — juego el que los jugadores tiran de las riendas de un caballo de juguete para avanzar. [Más información](https://drnlab.itch.io/clever-cowboys-never-ever-bite-that-cactus)
+- *Clever Cowboys Never Ever Bite That Cactus* — juego en el que los jugadores tiran de las riendas de un caballo de juguete para avanzar. [Más información](https://drnlab.itch.io/clever-cowboys-never-ever-bite-that-cactus)
 - *A jugar con Hugo* — reimplementación multijugador de los minijuegos del programa de televisión de los 90, con cuatro teléfonos como controles. [Código de Hugo - Into the Multiverse](https://github.com/gzalo/hugo-re).
 
 ## Pixel art y text art

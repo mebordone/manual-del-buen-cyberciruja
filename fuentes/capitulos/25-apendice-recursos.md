@@ -54,7 +54,7 @@
 - **Bici eléctrica cyberciruja.** [Elige tu propia aventura: Bici eléctrica cyberciruja](https://bici.gzalo.com/).
 - **Doom en un posnet.** Adaptación del juego para una terminal de pago. [Código de la adaptación](https://github.com/gzalo/doomgeneric-vx).
 - **Escalatrónico7000.** Juego mecánico en el que una marioneta de metal escala una pieza de madera. [Ficha de Todo.Normal](https://www.todonormal.com/pages/escalatronico7000.html).
-- **Endif** Un *trackball* hecho con la bola de un desodorante *roll-on* para *Marble Madness* y una manija que se desliza de lado a lado para *Arkanoid*. [Endif en Instagram](https://www.instagram.com/endif_ok/).
+- **Endif.** Un *trackball* hecho con la bola de un desodorante *roll-on* para *Marble Madness* y una manija que se desliza de lado a lado para *Arkanoid*. [Endif en Instagram](https://www.instagram.com/endif_ok/).
 - **Poslaroid.** Fotocabina hecha con un posnet que imprime las fotos en papel térmico por Bluetooth. [Código de Poslaroid](https://github.com/gzalo/poslaroid/).
 - **Video analógico de Manía.** Instalación en la que el público podía modificar su propia imagen en tiempo real. [Manía Taller y Escuela](https://www.instagram.com/mania.talleryescuela/).
 - **Clever Cowboys Never Ever Bite That Cactus.** Juego con un mando que se maneja tirando de unas riendas. [Juego y armado del mando](https://drnlab.itch.io/clever-cowboys-never-ever-bite-that-cactus).

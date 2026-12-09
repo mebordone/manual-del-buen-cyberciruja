@@ -66,5 +66,5 @@ Una mayoría (265 de 307) considera insostenible el modelo industrial de fabrica
 
 En términos concretos, en 2024 la red entregó **134 computadoras** y **17 dispositivos móviles y tablets** a personas y organizaciones que los necesitaban. Ese año también se realizaron talleres de "desgooglelización" de celulares, reparatones para mujeres y disidencias, y se publicaron nuevos números de los fanzines del movimiento.
 
-Los Encuentros Federales son el espacio presencial de articulación: Córdoba en noviembre de 2023, Rosario en agosto de 2024, Buenos Aires en agosto de 2025.
+Los Encuentros Federales son el espacio presencial de articulación: Córdoba en noviembre de 2023, Rosario en agosto de 2024, Buenos Aires en agosto de 2025 y La Plata en agosto de 2026.
 
