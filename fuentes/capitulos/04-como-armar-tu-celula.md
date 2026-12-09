@@ -37,7 +37,7 @@ No necesitás permiso de nadie. No necesitás ser experta en todo. No necesitás
 - **Telegram:** el canal principal de comunicación del movimiento. Hay grupos locales y uno nacional.
 - **Foro Rebelión Digital:** para discusiones más largas y documentación técnica.
 - **Blog de Cybercirujas:** para publicar balances, experiencias y materiales.
-- **Encuentros Federales:** espacios presenciales de articulación nacional. Se realizaron en Córdoba (2023), Rosario (2024) y Buenos Aires (2025).
+- **Encuentros Federales:** espacios presenciales de articulación nacional. Se realizaron en Córdoba (2023), Rosario (2024), Buenos Aires (2025) y La Plata (2026).
 
 ## Acuerdos de convivencia: el código de conducta
 

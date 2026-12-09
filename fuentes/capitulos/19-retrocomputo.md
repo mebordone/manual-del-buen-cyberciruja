@@ -25,11 +25,11 @@ Mucho más de lo que parece:
 - **Consola de retrogaming** — para jugar los juegos que se diseñaron para esa época de hardware.
 - **Plataforma de aprendizaje** — para entender cómo funciona un sistema operativo desde abajo.
 
-## La PDC32 y la PDC3: las computadoras que desafían todo
+## La PDC32 y la PDC8: las computadoras que desafían todo
 
 Roberto Gudiño (Córdoba) es un técnico electrónico que llevó el retrocómputo a su consecuencia más extrema: construir su propia computadora completamente desde cero, tanto el hardware como el software.
 
-Su primer proyecto fue la **PDC3**. Le siguió la **PDC32**, presentada en el Primer Encuentro Federal de 2023 en Córdoba, donde generó uno de los momentos más memorables del movimiento.
+Su primer proyecto fue la **PDC8**. Le siguió la **PDC32**, presentada en el Primer Encuentro Federal de 2023 en Córdoba, donde generó uno de los momentos más memorables del movimiento.
 
 La PDC32 está construida con **lógica discreta**: los circuitos lógicos están hechos de transistores, compuertas AND/OR/NOT discretas, sin ningún chip de CPU comercial. Es, en términos de complejidad, lo que los ingenieros hacían en los años 60 antes de que existieran los microprocesadores.
 
@@ -38,7 +38,7 @@ Sus características:
 - **90% de componentes reciclados** de otras placas y equipos.
 - Pistas trazadas a mano sobre la placa.
 - BIOS, sistema operativo, ensamblador y filesystem desarrollados desde cero.
-- Emulador de código abierto: [github.com/gzalo/pdc32-emu](https://github.com/gzalo/pdc32-emu)
+- Emulador de código abierto y más información de la arquitectura: [github.com/gzalo/pdc32-emu](https://github.com/gzalo/pdc32-emu)
 
 Lo que hizo la presentación en el Primer Encuentro Federal especialmente notable fue que el proyecto del emulador **arrancó espontáneamente en esa misma jornada**: un grupo de cybercirujas que vio la PDC32 se puso a trabajar en el emulador sin que nadie lo hubiera planificado. Eso es comunidad.
 

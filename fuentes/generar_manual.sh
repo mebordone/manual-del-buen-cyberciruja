@@ -63,6 +63,7 @@ pandoc "${CAPITULOS[@]}" \
   -o "$OUTPUT_DIR/manual_cybercirujeo.epub" \
   --toc \
   --toc-depth=2 \
+  --number-sections \
   --epub-cover-image="$TAPA" \
   -M "date=${SELLO}"
 

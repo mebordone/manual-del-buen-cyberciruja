@@ -58,3 +58,6 @@ Una notebook vieja puede tener una segunda vida muy diferente a ser "una computa
 
 Los TouchPads de laptops también se pueden reutilizar como periféricos independientes conectados por USB. Ver: <https://cybercirujas.rebelion.digital/foro/viewtopic.php?t=415>
 
+## Proyectos mecánicos: Bici eléctrica cyberciruja
+
+No todos los proyectos están relacionados con software. Por ejemplo, Gzalo documentó cómo electrificó una bici convencional que ya tenía usando varios componentes reciclados: [Elige tu propia aventura: Bici eléctrica cyberciruja](https://bici.gzalo.com/).
