@@ -2,7 +2,7 @@
 
 Una entrada por edición, de la más nueva a la más vieja. La edición se define en `fuentes/EDICION` y cada una tiene su [release](https://github.com/mebordone/manual-del-buen-cyberciruja/releases).
 
-## Sin publicar
+## Edición 2026.12.09 — 9 de diciembre de 2026
 
 ### Contenido
 
