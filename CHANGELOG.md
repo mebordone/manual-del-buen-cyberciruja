@@ -2,6 +2,19 @@
 
 Una entrada por edición, de la más nueva a la más vieja. La edición se define en `fuentes/EDICION` y cada una tiene su [release](https://github.com/mebordone/manual-del-buen-cyberciruja/releases).
 
+## Sin publicar
+
+### Contenido
+
+- Cacharreo, Retrocómputo, Arte electrónico, Videojuegos y Recursos suman proyectos, controles alternativos y el 4.º Encuentro Federal (La Plata, agosto de 2026), aportados por gzalo en el [PR #3](https://github.com/mebordone/manual-del-buen-cyberciruja/pull/3). Corrige el nombre de la primera computadora de Roberto Gudiño: es la PDC8.
+- Los capítulos 1 y 2 suman La Plata 2026 a la lista de encuentros federales.
+- El EPUB numera las secciones igual que el PDF.
+
+### Créditos
+
+- Nueva subsección *Colaboraciones*, con quienes abrieron issues o pull requests.
+- La compilación figura como Matías Bordone (mebordone) y la tapa como obra de Chinasky (esaracho).
+
 ## Edición 2026.11.30 — 30 de noviembre de 2026
 
 ### Título y tapa

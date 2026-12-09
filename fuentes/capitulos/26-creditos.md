@@ -6,9 +6,19 @@ Este libro es una compilación. La licencia del conjunto es [CC0](https://creati
 
 ## Esta edición {.unnumbered}
 
-- Compilación y edición: mebordone.
-- Revisión de capítulos: este lugar queda para sumar a quien tome un capítulo.
+- Compilación y edición: Matías Bordone (mebordone).
+- Tapa: Chinasky (esaracho), CC0.
 - Licencia del conjunto: CC0.
+
+## Colaboraciones {.unnumbered}
+
+Gracias a quienes abrieron un issue o un pull request en el [repositorio del libro](https://github.com/mebordone/manual-del-buen-cyberciruja). Cada aporte quedó en esta edición:
+
+- **esaracho (Chinasky):** la tapa del libro y las dependencias para Fedora 45 ([PR #2](https://github.com/mebordone/manual-del-buen-cyberciruja/pull/2)).
+- **gzalo:** proyectos, controles alternativos, el 4.º Encuentro Federal y la corrección de la PDC8 ([PR #3](https://github.com/mebordone/manual-del-buen-cyberciruja/pull/3)).
+- **RHMedel:** señaló que el código de conducta se mencionaba sin explicarse ([issue #1](https://github.com/mebordone/manual-del-buen-cyberciruja/issues/1)). De ahí salió la sección de acuerdos de convivencia.
+
+Y a quienes aportan en el foro y en las células, de donde sale la mayor parte de este material.
 
 ## Textos que este libro retoma {.unnumbered}
 

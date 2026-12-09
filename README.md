@@ -29,7 +29,7 @@ El libro crece cuando alguien lo usa y lo corrige. No hace falta reescribirlo en
 - Abrí un pull request o un issue en este repo.
 - Un procedimiento nuevo conviene contarlo primero en el [foro](https://cybercirujas.rebelion.digital/foro/), y después traerlo al capítulo.
 
-Quién escribió cada pieza está en Créditos, al final del libro.
+Quién escribió cada pieza está en Créditos, al final del libro. Quien abra un issue o un pull request figura ahí, en *Colaboraciones*, con su usuario de GitHub, salvo que pida otro nombre o no figurar.
 
 ## Generar el libro
 
