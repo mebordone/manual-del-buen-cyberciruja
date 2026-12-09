@@ -77,6 +77,6 @@
 
 ---
 
-*Manual del buen Cybercirujeo — Licencia CC0 — 2026*
+*Manual del buen Cybercirujeo — Licencia CC BY 4.0 — 2026*
 
 *"El uso de la tecnología no es neutral."*

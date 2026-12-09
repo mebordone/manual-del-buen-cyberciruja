@@ -6,6 +6,8 @@
 
 # ¿Qué es Cybercirujas?
 
+> **Nota editorial.** Este capítulo se basa en Nieto, Bordone y Rojo (2025), «El movimiento Cybercirujas de Argentina», publicado en *Ciencia, Tecnología y Política* (UNLP): <https://revistas.unlp.edu.ar/CTyP/article/view/19467>. Se publica bajo CC BY 4.0 con autorización de quienes lo escribieron.
+
 ## El cirujeo como punto de partida
 
 En Argentina, *cirujear* es recuperar lo que otros descartan. Es una práctica popular de supervivencia, de ingenio, de resistencia ante el desperdicio. Los Cybercirujas tomamos esa palabra y la llevamos al mundo digital: recuperamos computadoras descartadas, les damos nueva vida, y en el camino compartimos el conocimiento que hace posible esa recuperación.

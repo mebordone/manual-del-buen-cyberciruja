@@ -4,7 +4,7 @@ Guía práctica del movimiento [Cybercirujas](https://cybercirujas.rebelion.digi
 
 Este libro junta prácticas que ya circulan en ollas, reparatones, el foro y las células. Sirve para entender de qué se trata el movimiento, para organizar una actividad en tu ciudad y para recuperar máquinas. No hace falta ser expertx ni leerlo de punta a punta.
 
-Licencia: [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.es) — dominio público. Copiá, modificá, redistribuí libremente.
+Licencia: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es), Matías Bordone, salvo donde se indique otra cosa. Copiá, modificá y redistribuí citando la fuente. La tapa, de Chinasky, es [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.es). El detalle está en Créditos, al final del libro.
 
 ## Leer el borrador actual
 

@@ -34,4 +34,4 @@ Si el árbol de Git tiene cambios sin commit, el sello termina en `+local`.
 
 ## Licencia
 
-CC0 — dominio público. Copiá, modificá, redistribuí libremente.
+CC BY 4.0, Matías Bordone, salvo donde se indique otra cosa. La tapa (`portada/`), de Chinasky, es CC0. El detalle está en `capitulos/26-creditos.md`.

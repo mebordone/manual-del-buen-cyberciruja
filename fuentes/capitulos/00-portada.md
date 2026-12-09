@@ -4,6 +4,7 @@ subtitle: "Guía práctica para recuperar tecnología y construir comunidad"
 author: "Comunidad Cybercirujas"
 date: "2026"
 lang: es
+rights: "CC BY 4.0, Matías Bordone, salvo donde se indique otra cosa"
 toc: true
 toc-depth: 2
 numbersections: true

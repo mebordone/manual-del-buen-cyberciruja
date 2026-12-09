@@ -16,5 +16,5 @@ Está escrito para quien quiere abrir una computadora por primera vez. Para quie
 
 No hace falta ser experto. Hace falta querer.
 
-Licencia: [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.es) — podés copiar, modificar y distribuir libremente. Si mejorás algo, compartilo.
+Licencia: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es), Matías Bordone, salvo donde se indique otra cosa (ver Créditos). Podés copiar, modificar y distribuir este libro citando la fuente. Si mejorás algo, compartilo.
 

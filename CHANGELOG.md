@@ -15,6 +15,12 @@ Una entrada por edición, de la más nueva a la más vieja. La edición se defin
 - Nueva subsección *Colaboraciones*, con quienes abrieron issues o pull requests.
 - La compilación figura como Matías Bordone (mebordone) y la tapa como obra de Chinasky (esaracho).
 
+### Licencia
+
+- Las ediciones 2026.11 y 2026.11.30 figuraban por error como CC0. El contenido del libro es CC BY 4.0, Matías Bordone, salvo donde se indique otra cosa; la tapa, de Chinasky, es CC0.
+- Créditos suma una subsección *Licencias*. El manifiesto (con autorización de Soldan) y el capítulo *¿Qué es Cybercirujas?* (con autorización de Paula Nieto y Cristián Rojo) se publican bajo CC BY 4.0, y cada uno lo aclara en una nota editorial.
+- El EPUB declara la licencia en sus metadatos.
+
 ## Edición 2026.11.30 — 30 de noviembre de 2026
 
 ### Título y tapa

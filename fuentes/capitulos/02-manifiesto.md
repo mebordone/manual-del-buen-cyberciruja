@@ -2,7 +2,7 @@
 
 # Manifiesto Cyberciruja (2021) {.unnumbered}
 
-> **Nota editorial.** Este es el manifiesto de 2021, tal como se publicó el 5 de marzo en [rebelion.digital](https://rebelion.digital/2021/03/05/manifiesto-cyberciruja/), después de aparecer en *ATDT* N.º 2 y en un gopher de texto plano. Se reproduce con el conocimiento de Soldan, sin cambios y con las aclaraciones del final, salvo una invitación a un encuentro de marzo de 2021. Conserva el humor, el tono de combate y las formas de entonces. Como dice el propio texto, no representa las ideas de todas las personas cybercirujas.
+> **Nota editorial.** Este es el manifiesto de 2021, tal como se publicó el 5 de marzo en [rebelion.digital](https://rebelion.digital/2021/03/05/manifiesto-cyberciruja/), después de aparecer en *ATDT* N.º 2 y en un gopher de texto plano. Se reproduce con autorización de su autor, Soldan, bajo CC BY 4.0, sin cambios y con las aclaraciones del final, salvo una invitación a un encuentro de marzo de 2021. Conserva el humor, el tono de combate y las formas de entonces. Como dice el propio texto, no representa las ideas de todas las personas cybercirujas.
 
 Un fantasma recorre las esquinas atestadas de basura tecnológica: el fantasma de los crotos digitales y linyeras electrónicos que luchan contra la obsolescencia programada, las GAFAM y los chetos de la web obesa.
 

@@ -44,7 +44,7 @@ El libro crece cuando alguien lo usa y lo corrige. No hace falta reescribirlo en
 - Se puede tomar un solo capítulo para revisarlo.
 - Un procedimiento nuevo conviene contarlo primero en el foro, donde lo ve quien lo probó, y después traerlo al capítulo.
 
-La licencia es CC0: podés copiar, modificar y distribuir este texto. Si mejorás algo, compartilo, para que la edición siguiente lo incorpore.
+La licencia es [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es), salvo donde se indique otra cosa (ver Créditos): podés copiar, modificar y distribuir este texto citando la fuente. Si mejorás algo, compartilo, para que la edición siguiente lo incorpore.
 
 Quién escribió cada pieza está en Créditos, al final.
 
