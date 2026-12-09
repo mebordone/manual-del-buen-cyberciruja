@@ -125,6 +125,12 @@ Estas mejoras surgieron de la revisión editorial de abril 2026 y aún no están
 
 ---
 
+## ISBN
+
+- **[ ] ISBN.** Tramitarlo ante la Agencia Argentina de ISBN (Cámara Argentina del Libro). PDF y EPUB llevan un ISBN cada uno.
+
+---
+
 ## Tareas pendientes para la comunidad
 
 Estas secciones están escritas con contenido base pero esperan enriquecimiento colectivo:
